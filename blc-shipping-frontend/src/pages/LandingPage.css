@@ -1,0 +1,276 @@
+@keyframes borderAnimation {
+  0% {
+    border-color: #3b82f6;
+  }
+  50% {
+    border-color: #60a5fa;
+  }
+  100% {
+    border-color: #3b82f6;
+  }
+}
+
+@keyframes polygonAnimation {
+  0% {
+    transform: translateX(0);
+  }
+  50% {
+    transform: translateX(20px);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+
+.animate-border {
+  animation: borderAnimation 2s infinite;
+}
+
+.animate-polygon {
+  animation: polygonAnimation 5s infinite;
+}
+
+.text-gray-100:hover {
+  color: #60a5fa;
+}
+
+.animated-border {
+  position: relative;
+  border: 5px solid transparent;
+  border-radius: 20px;
+  background: linear-gradient(#121213, #121213), linear-gradient(#121213 30%, rgba(18, 18, 19, 0.6) 80%, rgba(18, 18, 19, 0)), linear-gradient(90deg, #3b82f6, #60a5fa, #ffffff, #60a5fa, #3b82f6);
+  background-origin: border-box;
+  background-clip: padding-box, border-box, border-box;
+  background-size: 100%;
+  animation: animate 2s infinite linear;
+}
+
+.animated-border::after {
+  content: "";
+  background: linear-gradient(90deg, #3b82f6, #60a5fa, #ffffff, #60a5fa, #3b82f6);
+  background-size: 200%;
+  height: 50%;
+  width: 100%;
+  position: absolute;
+  bottom: -10px;
+  left: 0;
+  z-index: -1;
+  filter: blur(25px);
+  animation: animate 2s infinite linear;
+}
+
+@keyframes animate {
+  0% {
+    background-position: 0;
+  }
+  100% {
+    background-position: 200%;
+  }
+}
+
+.animated-border:hover,
+.animated-border:hover::after {
+  animation: animate 0.9s infinite linear;
+}
+
+.underline {
+  text-decoration: underline;
+}
+
+.particle {
+  position: absolute;
+  width: 2px;
+  height: 2px;
+  background: rgba(255, 255, 255, 0.5);
+  border-radius: 50%;
+  animation: fall 5s linear forwards;
+}
+
+.particle-container {
+  pointer-events: none;
+}
+
+@keyframes fall {
+  0% {
+    transform: translateY(-10vh);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(100vh);
+    opacity: 0;
+  }
+}
+
+.floating-element {
+  position: absolute;
+  width: 100px;
+  height: 100px;
+  background: linear-gradient(45deg, #3b82f6, #60a5fa);
+  border-radius: 50%;
+  filter: blur(20px);
+  opacity: 0.15;
+  animation: float 8s ease-in-out infinite;
+  pointer-events: none;
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0) scale(1);
+  }
+  50% {
+    transform: translateY(-20px) scale(1.1);
+  }
+}
+
+.animate-text-gradient {
+  background: linear-gradient(90deg, #fff, #3b82f6, #fff);
+  background-size: 200% auto;
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  animation: textGradient 8s linear infinite;
+}
+
+@keyframes textGradient {
+  0% {
+    background-position: 0% 50%;
+  }
+  100% {
+    background-position: 200% 50%;
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 1s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animated-border-green {
+  position: relative;
+  border: 5px solid transparent;
+  border-radius: 20px;
+  background: linear-gradient(#121213, #121213), linear-gradient(#121213 30%, rgba(18, 18, 19, 0.6) 80%, rgba(18, 18, 19, 0)), linear-gradient(90deg, #059669, #10b981, #ffffff, #10b981, #059669);
+  background-origin: border-box;
+  background-clip: padding-box, border-box, border-box;
+  background-size: 100%;
+  animation: animate-green 2s infinite linear;
+}
+
+.animated-border-green::after {
+  content: "";
+  background: linear-gradient(90deg, #059669, #10b981, #ffffff, #10b981, #059669);
+  background-size: 200%;
+  height: 50%;
+  width: 100%;
+  position: absolute;
+  bottom: -10px;
+  left: 0;
+  z-index: -1;
+  filter: blur(25px);
+  animation: animate-green 2s infinite linear;
+}
+
+@keyframes animate-green {
+  0% {
+    background-position: 0;
+  }
+  100% {
+    background-position: 200%;
+  }
+}
+
+.animated-border-green:hover,
+.animated-border-green:hover::after {
+  animation: animate-green 0.9s infinite linear;
+}
+
+/* Red button animation */
+.animated-border-red {
+  position: relative;
+  border: 5px solid transparent;
+  border-radius: 20px;
+  background: linear-gradient(#121213, #121213), linear-gradient(#121213 30%, rgba(18, 18, 19, 0.6) 80%, rgba(18, 18, 19, 0)), linear-gradient(90deg, #dc2626, #ef4444, #ffffff, #ef4444, #dc2626);
+  background-origin: border-box;
+  background-clip: padding-box, border-box, border-box;
+  background-size: 100%;
+  animation: animate-red 2s infinite linear;
+}
+
+.animated-border-red::after {
+  content: "";
+  background: linear-gradient(90deg, #dc2626, #ef4444, #ffffff, #ef4444, #dc2626);
+  background-size: 200%;
+  height: 50%;
+  width: 100%;
+  position: absolute;
+  bottom: -10px;
+  left: 0;
+  z-index: -1;
+  filter: blur(25px);
+  animation: animate-red 2s infinite linear;
+}
+
+@keyframes animate-red {
+  0% {
+    background-position: 0;
+  }
+  100% {
+    background-position: 200%;
+  }
+}
+
+.animated-border-red:hover,
+.animated-border-red:hover::after {
+  animation: animate-red 0.9s infinite linear;
+}
+
+/* Blue button animation */
+.animated-border-blue {
+  position: relative;
+  border: 5px solid transparent;
+  border-radius: 20px;
+  background: linear-gradient(#121213, #121213), linear-gradient(#121213 30%, rgba(18, 18, 19, 0.6) 80%, rgba(18, 18, 19, 0)), linear-gradient(90deg, #2563eb, #3b82f6, #ffffff, #3b82f6, #2563eb);
+  background-origin: border-box;
+  background-clip: padding-box, border-box, border-box;
+  background-size: 100%;
+  animation: animate-blue 2s infinite linear;
+}
+
+.animated-border-blue::after {
+  content: "";
+  background: linear-gradient(90deg, #2563eb, #3b82f6, #ffffff, #3b82f6, #2563eb);
+  background-size: 200%;
+  height: 50%;
+  width: 100%;
+  position: absolute;
+  bottom: -10px;
+  left: 0;
+  z-index: -1;
+  filter: blur(25px);
+  animation: animate-blue 2s infinite linear;
+}
+
+@keyframes animate-blue {
+  0% {
+    background-position: 0;
+  }
+  100% {
+    background-position: 200%;
+  }
+}
+
+.animated-border-blue:hover,
+.animated-border-blue:hover::after {
+  animation: animate-blue 0.9s infinite linear;
+}

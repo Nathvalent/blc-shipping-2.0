@@ -1,0 +1,13 @@
+.git
+.vscode
+.dockerignore
+.gitignore
+config
+build
+node_modules
+npm-debug.log
+docker-compose.yaml
+Dockerfile
+README.md
+dist
+*.log
