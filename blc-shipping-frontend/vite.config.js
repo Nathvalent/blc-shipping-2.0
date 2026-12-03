@@ -22,6 +22,7 @@ export default defineConfig(({ mode }) => {
       port: env.VITE_SERVER_PORT,
       strictPort: true,
       allowedHosts: [
+        "shipping-blc.petra.ac.id",
         "blc.petra.ac.id/*",
         "blc.petra.ac.id",
         "kelvinsidhartasie.my.id",

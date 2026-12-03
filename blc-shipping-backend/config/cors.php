@@ -20,6 +20,8 @@ return [
     'allowed_methods' => ['*'],
 
     'allowed_origins' => [
+        'https://shipping-blc.petra.ac.id',
+        'http://shipping-blc.petra.ac.id',
         'http://blc.petra.ac.id',
         'https://blc.petra.ac.id',
         'https://slg.petra.ac.id',
